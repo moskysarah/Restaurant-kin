@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hero-header{
+    background-image: url("mes images/header image.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 400px;
+    text-align: center;
+    color: white;
+   
+    
+}
+nav ul{
+   display: flex;
+   justify-content: center;
+   list-style: none;
+   gap: 2rem;
+   padding-top: 1rem;
+
+}
+ul li a{
+    text-decoration:none ;
+    color: white;
+}
+a:hover{
+    color: orangered;
+    transition-duration: 3s;
+}
+
+.header-content{
+     padding-top: 5rem;
+}
+
+p{
+   margin-top: 1rem; 
+}
+button{
+    width: 100px;
+    height: 40px;
+    background-color: orangered;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+button:hover{
+    width: 100px;
+    height: 40px;
+    background-color: white;
+    border: none;
+    border-radius: 15px;
+    color: orangered;
+    margin-top: 2rem;
+    cursor: pointer;
+    transition-duration: 5s;
+}
+
+
+.h1{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.section-parent{
+    display: flex;
+    gap: 2rem;
+    margin-top: 4rem;
+    justify-content: center;
+}
+
+img{
+    width:250px ;
+    height: 250px;
+    border-radius: 25px;
+}
+
+footer{
+    background-color: orangered;
+    color: white;
+    height: 150px;
+    text-align: center;
+    padding-top: 2rem;
+}
